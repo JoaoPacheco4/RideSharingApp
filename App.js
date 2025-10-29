@@ -5,7 +5,7 @@ import MapScreen from './src/views/MapView';
 
 /**
  * Componente principal da aplicação
- * Configura a estrutura base e fornece o contexto de segurança para a view
+ * Configura a estrutura base e contexto de segurança
  */
 export default function App() {
   return (
